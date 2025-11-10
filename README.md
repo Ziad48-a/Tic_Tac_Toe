@@ -21,7 +21,7 @@ User Interface Development: Create a user-friendly interface for interacting wit
 interface should allow users to make moves on the 4x4x4 grid and display the AI's decisions clearly (i.e., 
 in an understandable manner), enhancing the overall user experience.
 
-Optimisation: Optimise algorithms for responsiveness and efficiency, considering the computational 
+Optimization: Optimize algorithms for responsiveness and efficiency, considering the computational 
 demands of the three-dimensional game space. 
 
 Expected Outcome: The project's successful outcome will be an intelligent Cubic player capable of 
